@@ -16,3 +16,5 @@ let num = 99.4;
 console.log(Math.round(num)); // 99
 console.log(Math.floor(num)); //99
 console.log(Math.ceil(num));  // 100
+
+console.log("hello ji");
